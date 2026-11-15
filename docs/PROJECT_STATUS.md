@@ -5,7 +5,7 @@ Last documented status: 15 November 2026.
 | Track | Scope | Current status |
 |---|---|---|
 | Track 1 | Quantitative prediction and validation | Prospective ACLED forecast is locked; evaluation pending complete target-period data |
-| Track 2 | Contextual and geopolitical analyst | Owner-confirmed complete; foundational phases 11A–11L are documented |
+| Track 2 | Contextual and geopolitical analyst | Owner reports overall workflow complete; archived Phase 12E.18K human adjudication remains pending |
 | Track 3 | Interactive intelligence platform | Planned; no working application committed yet |
 
 ## Track 1 details
