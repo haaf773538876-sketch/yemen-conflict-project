@@ -18,7 +18,7 @@ Methods documented in the prediction experiments include persistence and trailin
 ### Track 2 — Contextual & Geopolitical Analyst
 This track studies the conflict through historical, political, social, economic, geographic, and regional/international dimensions. Its documented foundational workflow includes evidence registration, publication-date review, source-diversity checks, claim adjudication, contextual briefs, and indicator monitoring.
 
-**Current status:** The project owner has confirmed that Track 2 is complete. The conversation record documents foundational work through Phases 11A–11L. The underlying deliverables still need to be imported from the authoritative project workspace before this repository can be considered a complete archive of Track 2.
+**Current status:** The project owner reports Track 2 as complete at the overall workflow level. The available project records extend beyond Phases 11A–11L through Phase 12E.18K, covering regional-context architecture, evidence-registry integration, geopolitical relationship-gap audits, article discovery/validation, and claim-source reconciliation. Important qualification: the latest Phase 12E.18K report explicitly marks human adjudication as pending; claims remain `PENDING`/`NOT_ADMITTED`, and no final evidence IDs were created. This unresolved evidence-review subtask must not be represented as completed. The selected run reports are being prepared for import; the repository does not yet contain the full source code, notebooks, or complete evidence registry.
 
 ### Track 3 — Interactive Intelligence Platform
 A planned user-facing platform to explore approved outputs from Tracks 1 and 2 through dashboards, maps, timelines, research records, and scenario reports.
