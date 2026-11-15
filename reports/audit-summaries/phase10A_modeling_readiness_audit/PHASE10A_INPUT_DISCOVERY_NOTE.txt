@@ -1,0 +1,4 @@
+The expected weekly panel filenames were not found as loose files or exact ZIP members.
+No similarly named file was substituted. Review phase10a_panel_discovery_diagnostics.csv.
+Expected exact names: yemen_weekly_model_ready.csv, yemen_weekly_event_panel.csv
+Search locations: project root, all of MyDrive, non-Drive /content paths, and ZIP members under project reports.
