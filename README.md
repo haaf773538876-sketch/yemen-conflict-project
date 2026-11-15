@@ -44,7 +44,7 @@ The original datasets are not included in this initial repository release. Obtai
 ## Repository structure
 
 - `docs/` — project status, data governance, and repository guidance.
-- `assets/infographics/` — introductory project infographics.
+- `assets/` — introductory project infographics.
 - `track-1-prediction-validation/` — documentation for the quantitative forecasting track.
 - `track-2-contextual-analyst/` — documentation for the contextual research track.
 - `track-3-interactive-platform/` — roadmap for the planned platform.
